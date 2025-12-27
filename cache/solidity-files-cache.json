@@ -1,0 +1,78 @@
+{
+  "_format": "hh-sol-cache-2",
+  "files": {
+    "D:\\authorization-vault\\contracts\\AuthorizationManager.sol": {
+      "lastModificationDate": 1766818428120,
+      "contentHash": "456a4604c4f93c7033e47f6db0e98c8f",
+      "sourceName": "contracts/AuthorizationManager.sol",
+      "solcConfig": {
+        "version": "0.8.20",
+        "settings": {
+          "evmVersion": "paris",
+          "optimizer": {
+            "enabled": false,
+            "runs": 200
+          },
+          "outputSelection": {
+            "*": {
+              "*": [
+                "abi",
+                "evm.bytecode",
+                "evm.deployedBytecode",
+                "evm.methodIdentifiers",
+                "metadata"
+              ],
+              "": [
+                "ast"
+              ]
+            }
+          }
+        }
+      },
+      "imports": [],
+      "versionPragmas": [
+        "^0.8.20"
+      ],
+      "artifacts": [
+        "AuthorizationManager"
+      ]
+    },
+    "D:\\authorization-vault\\contracts\\SecureVault.sol": {
+      "lastModificationDate": 1766818452286,
+      "contentHash": "54c4f90e2a37b756386b8ff204ebe25a",
+      "sourceName": "contracts/SecureVault.sol",
+      "solcConfig": {
+        "version": "0.8.20",
+        "settings": {
+          "evmVersion": "paris",
+          "optimizer": {
+            "enabled": false,
+            "runs": 200
+          },
+          "outputSelection": {
+            "*": {
+              "*": [
+                "abi",
+                "evm.bytecode",
+                "evm.deployedBytecode",
+                "evm.methodIdentifiers",
+                "metadata"
+              ],
+              "": [
+                "ast"
+              ]
+            }
+          }
+        }
+      },
+      "imports": [],
+      "versionPragmas": [
+        "^0.8.20"
+      ],
+      "artifacts": [
+        "IAuthorizationManager",
+        "SecureVault"
+      ]
+    }
+  }
+}
